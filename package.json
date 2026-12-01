@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-local-auth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Локальный сайт-портфолио с регистрацией и SQLite",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
